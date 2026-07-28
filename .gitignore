@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+models/emotion_model.h5
+haarcascade_frontalface_default.xml
+.DS_Store
